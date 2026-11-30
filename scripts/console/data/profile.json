@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "login": "tiagovilasboas",
  "createdAt": "2012-07-19",
  "followers": 72,
  "prs": {
-  "total": 820,
-  "merged": 777
+  "total": 842,
+  "merged": 799
  },
  "repos": 29,
  "stars": 106,
  "forks": 23,
- "contributions": 8831,
- "activeDays": 220,
+ "contributions": 8832,
+ "activeDays": 221,
  "streak": {
   "current": 1,
   "longest": 85
@@ -19,28 +19,28 @@
  "languages": [
   {
    "name": "Go",
-   "pct": 61.890547621411116
+   "pct": 60.378462669847174
   },
   {
    "name": "TypeScript",
-   "pct": 28.238934180411412
+   "pct": 29.970167113261176
   },
   {
    "name": "HTML",
-   "pct": 4.749361572287487
+   "pct": 4.596151059569065
   },
   {
    "name": "JavaScript",
-   "pct": 3.900133041697517
+   "pct": 3.781746690616477
   },
   {
    "name": "Python",
-   "pct": 1.2210235841924653
+   "pct": 1.2734724667061106
   }
  ],
  "downshift": {
   "stars": 6,
-  "release": "v0.24.1"
+  "release": "v0.26.0"
  },
  "calendar": [
   [
@@ -1502,6 +1502,10 @@
   [
    "2026-11-29",
    0
+  ],
+  [
+   "2026-11-30",
+   97
   ]
  ]
 }
