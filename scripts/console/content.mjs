@@ -4,20 +4,20 @@
 export const LINKS = [
   { key: 'linkedin', label: 'LinkedIn', handle: 'in/tiagovilasboas', url: 'https://www.linkedin.com/in/tiagovilasboas/' },
   { key: 'devto', label: 'DEV.to', handle: '@tiagovilasboas', url: 'https://dev.to/tiagovilasboas' },
-  { key: 'downshift', label: 'Downshift', handle: 'downshift-ai', url: 'https://downshift-ai.vercel.app/' },
+  { key: 'downshift', label: 'Downshift', handle: 'downshift-ai.app', url: 'https://downshift-ai.app/' },
   { key: 'sponsor', label: 'Sponsor', handle: 'support my oss', url: 'https://github.com/sponsors/tiagovilasboas' },
 ];
 
 export const DOWNSHIFT = {
-  url: 'https://downshift-ai.vercel.app/',
+  url: 'https://downshift-ai.app/',
   repo: 'tiagovilasboas/downshift-ai',
-  tagline: "Protect your coding agent's context window and route subagents to the right model tier. No LLM in the loop.",
+  tagline: 'Cut the token waste in Claude Code, Codex and other coding agents: compact command output, keep every failure, run each subagent on the model you choose.',
   demo: [
     ['$ go test ./internal/...', '# ~4 KB to say everything passed'],
     ['Go test: PASS (53 packages ok, 4 without tests)', '# ~1 KB, same verdict'],
   ],
-  install: 'curl -fsSL https://raw.githubusercontent.com/tiagovilasboas/downshift-ai/main/install.sh | sh',
-  honest: 'Synthetic corpus: -72% bytes. Everyday savings not proven yet. Tokens, never dollars.',
+  install: 'brew install tiagovilasboas/tap/downshift',
+  honest: '202-fixture benchmark: -72.8% bytes. 30 days of my own use: about half of compacted output cut, under 1% of main-session input. Tokens, never dollars.',
 };
 
 export const IMPACT = [
