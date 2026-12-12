@@ -30,7 +30,7 @@ export function listRow(key, i, item) {
 <text x="${X}" y="${t}" class="gr" style="font-size:13px">0x${idx}</text>
 <text x="${X + 56}" y="${t}" font-weight="700" class="wh">${esc(clip(item.title, Math.floor(avail / CH15)))}</text>
 ${lines}
-<text x="${RIGHT}" y="${t}" text-anchor="end" class="bl" style="font-size:13px">open ↗</text>
+${item.url ? `<text x="${RIGHT}" y="${t}" text-anchor="end" class="bl" style="font-size:13px">open ↗</text>` : ''}
 <line x1="${X}" y1="${h - 1}" x2="${RIGHT}" y2="${h - 1}" stroke="${C.line}" stroke-dasharray="2 4"/>
 </g>`;
   const alt = item.sub ? `${item.title}. ${item.sub}` : item.title;
