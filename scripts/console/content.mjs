@@ -24,7 +24,7 @@ export const IMPACT = [
   {
     title: 'A domain knowledge base in internal Git',
     sub: 'Used as agent context in code review: business rules leave the heads of whoever remembers them and get checked in the PR.',
-    url: 'https://dev.to/tiagovilasboas/harness-engineer-como-um-knowledge-base-rag-centralizado-pode-impactar-positivamente-sua-empresa-2ako',
+    url: 'https://dev.to/tiagovilasboas/harness-engineering-uma-fonte-de-verdade-entre-cursor-kiro-codex-e-seus-agentes-4ji5',
   },
   {
     title: '+10% checkout sales in a month',
