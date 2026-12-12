@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="80" viewBox="0 0 440 80" role="img" aria-labelledby="t d">
 <title id="t">Downshift</title>
-<desc id="d">Downshift: downshift-ai</desc>
+<desc id="d">Downshift: downshift-ai.app</desc>
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:15px}
 .dim{fill:#8b949e}.gr{fill:#39d353}.mid{fill:#2ea043}.fg{fill:#c9d1d9}.wh{fill:#f0f6fc}
@@ -27,7 +27,7 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mo
 <g class="ln" style="animation-delay:0.30s">
 <rect x="30" y="14" width="402" height="52" rx="6" fill="#161b22" stroke="#30363d"/>
 <text x="44" y="37" font-weight="700" class="wh"><tspan class="gr">[3]</tspan> Downshift</text>
-<text x="44" y="56" class="dim" style="font-size:12px">downshift-ai</text>
+<text x="44" y="56" class="dim" style="font-size:12px">downshift-ai.app</text>
 <text x="418" y="46" text-anchor="end" class="bl">↗</text>
 </g>
 <path d="M16 0V80" fill="none" stroke="#30363d" stroke-width="1.2"/>

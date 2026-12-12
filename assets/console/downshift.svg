@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" role="img" aria-labelledby="t d">
 <title id="t">Downshift</title>
-<desc id="d">Downshift: Protect your coding agent&#39;s context window and route subagents to the right model tier. No LLM in the loop. Synthetic corpus: -72% bytes. Everyday savings not proven yet. Tokens, never dollars.</desc>
+<desc id="d">Downshift: Cut the token waste in Claude Code, Codex and other coding agents: compact command output, keep every failure, run each subagent on the model you choose. 202-fixture benchmark: -72.8% bytes. 30 days of my own use: about half of compacted output cut, under 1% of main-session input. Tokens, never dollars.</desc>
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:15px}
 .dim{fill:#8b949e}.gr{fill:#39d353}.mid{fill:#2ea043}.fg{fill:#c9d1d9}.wh{fill:#f0f6fc}
@@ -29,8 +29,8 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mo
 <rect class="cursor" x="384" y="28" width="10" height="20" fill="#39d353"/>
 <rect x="406" y="37" width="283.79999999999995" height="2" fill="url(#hl)"/>
 <text x="828" y="43" text-anchor="end" letter-spacing="2" class="dim" style="font-size:12px">★ 8 · v0.33.6</text>
-<g class="ln" style="animation-delay:.2s"><text x="52" y="92" font-weight="700" class="wh" style="font-size:16px">Protect your coding agent&#39;s context window and route subagents to the right</text></g>
-<g class="ln" style="animation-delay:.2s"><text x="52" y="116" font-weight="700" class="wh" style="font-size:16px">model tier. No LLM in the loop.</text></g>
+<g class="ln" style="animation-delay:.2s"><text x="52" y="92" font-weight="700" class="wh" style="font-size:16px">Cut the token waste in Claude Code, Codex and other coding agents: compact</text></g>
+<g class="ln" style="animation-delay:.2s"><text x="52" y="116" font-weight="700" class="wh" style="font-size:16px">command output, keep every failure, run each subagent on the model you choose.</text></g>
 <g class="ln" style="animation-delay:.5s">
 <rect x="52" y="148" width="776" height="124" rx="6" fill="#0d1117" stroke="#30363d"/>
 <path d="M52 176H828" stroke="#30363d"/>
@@ -39,9 +39,10 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mo
 <text x="68" y="202" class="wh" style="font-size:14px">$ go test ./internal/...</text><text x="812" y="202" text-anchor="end" class="dim" style="font-size:13px"># ~4 KB to say everything passed</text>
 <text x="68" y="224" class="gr" style="font-size:14px">Go test: PASS (53 packages ok, 4 without tests)</text><text x="812" y="224" text-anchor="end" class="dim" style="font-size:13px"># ~1 KB, same verdict</text>
 <line x1="68" y1="238" x2="812" y2="238" stroke="#30363d"/>
-<text x="68" y="258" style="font-size:13px"><tspan class="gr">$ </tspan><tspan class="bl">curl -fsSL https://raw.githubusercontent.com/tiagovilasboas/downshift-ai/main/install.sh | sh</tspan></text>
+<text x="68" y="258" style="font-size:13px"><tspan class="gr">$ </tspan><tspan class="bl">brew install tiagovilasboas/tap/downshift</tspan></text>
 </g>
-<g class="ln" style="animation-delay:0.85s"><text x="52" y="302" class="dim" style="font-size:13px"><tspan class="gr">// </tspan>Synthetic corpus: -72% bytes. Everyday savings not proven yet. Tokens, never dollars.</text></g>
+<g class="ln" style="animation-delay:0.85s"><text x="52" y="302" class="dim" style="font-size:13px"><tspan class="gr">// </tspan>202-fixture benchmark: -72.8% bytes. 30 days of my own use: about half of compacted output cut,</text></g>
+<g class="ln" style="animation-delay:0.90s"><text x="52" y="322" class="dim" style="font-size:13px">   under 1% of main-session input. Tokens, never dollars.</text></g>
 <path d="M16 0V360M864 0V360" fill="none" stroke="#30363d" stroke-width="1.2"/>
 <g fill="none" stroke="#39d353" stroke-width="2"></g>
 </svg>
