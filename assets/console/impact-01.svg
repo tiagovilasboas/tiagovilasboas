@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="80" viewBox="0 0 880 80" role="img" aria-labelledby="t d">
-<title id="t">A domain knowledge base in internal Git</title>
-<desc id="d">A domain knowledge base in internal Git. Used as agent context in code review: business rules leave the heads of whoever remembers them and get checked in the PR.</desc>
+<title id="t">A real IDOR caught before production</title>
+<desc id="d">A real IDOR caught before production. An AppSec prompt with a strict audit contract: 1 of 174 routes failed. Hardening also reported to Formbricks, Dub and Cal.com.</desc>
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:15px}
 .dim{fill:#8b949e}.gr{fill:#39d353}.mid{fill:#2ea043}.fg{fill:#c9d1d9}.wh{fill:#f0f6fc}
@@ -26,9 +26,9 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mo
 <rect x="16" y="0" width="848" height="80" fill="url(#grid)"/>
 <g class="ln" style="animation-delay:0.10s">
 <text x="52" y="16" class="gr" style="font-size:13px">0x01</text>
-<text x="108" y="16" font-weight="700" class="wh">A domain knowledge base in internal Git</text>
-<text x="108" y="39" class="fg" fill-opacity=".85" style="font-size:14px">Used as agent context in code review: business rules leave the heads of</text><text x="108" y="60" class="fg" fill-opacity=".85" style="font-size:14px">whoever remembers them and get checked in the PR.</text>
-
+<text x="108" y="16" font-weight="700" class="wh">A real IDOR caught before production</text>
+<text x="108" y="39" class="fg" fill-opacity=".85" style="font-size:14px">An AppSec prompt with a strict audit contract: 1 of 174 routes failed.</text><text x="108" y="60" class="fg" fill-opacity=".85" style="font-size:14px">Hardening also reported to Formbricks, Dub and Cal.com.</text>
+<text x="828" y="16" text-anchor="end" class="bl" style="font-size:13px">open ↗</text>
 <line x1="52" y1="79" x2="828" y2="79" stroke="#30363d" stroke-dasharray="2 4"/>
 </g>
 <path d="M16 0V80M864 0V80" fill="none" stroke="#30363d" stroke-width="1.2"/>
