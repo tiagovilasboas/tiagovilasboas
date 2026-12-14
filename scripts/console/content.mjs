@@ -22,8 +22,9 @@ export const DOWNSHIFT = {
 
 export const IMPACT = [
   {
-    title: 'A domain knowledge base in internal Git',
-    sub: 'Used as agent context in code review: business rules leave the heads of whoever remembers them and get checked in the PR.',
+    title: 'A real IDOR caught before production',
+    sub: 'An AppSec prompt with a strict audit contract: 1 of 174 routes failed. Hardening also reported to Formbricks, Dub and Cal.com.',
+    url: 'https://dev.to/tiagovilasboas/prompt-appsec-4-gaps-autorizacao-1k77',
   },
   {
     title: '+10% checkout sales in a month',
@@ -34,6 +35,10 @@ export const IMPACT = [
     title: 'A frontend observability contract adopted by the squads',
     sub: 'The same error and personal-data protection pattern in every front, with an open guide any squad can copy.',
     url: 'https://dev.to/tiagovilasboas/observabilidade-no-frontend-o-http-200-esconde-900-catch-vazios-53jd',
+  },  {
+    title: 'A full PWA game shipped in one day',
+    sub: 'Claude Code inside a harness: 2,700 lines of vanilla JS, and a Playwright bot playtested it and found 16 issues before release.',
+    url: 'https://dev.to/tiagovilasboas/i-built-a-full-pwa-game-in-one-day-with-claude-opus-55-and-claude-code-here-is-the-real-token-41p7',
   },
 ];
 
