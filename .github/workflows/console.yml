@@ -58,19 +58,23 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set -euo pipefail
           files=(README.md scripts/console/data/profile.json assets/console/*.svg)
           if git diff --quiet -- "${files[@]}"; then
             echo "Console unchanged; nothing to commit"
             exit 0
           fi
-          additions=$(for f in "${files[@]}"; do
-            jq -n --arg path "$f" --arg contents "$(base64 -w0 "$f")" '{path: $path, contents: $contents}'
-          done | jq -s .)
+          # Keep large SVG payloads out of argv, both per file and in aggregate.
+          additions=$(mktemp)
+          trap 'rm -f -- "$additions"' EXIT
+          for f in "${files[@]}"; do
+            base64 -w0 -- "$f" | jq -Rs --arg path "$f" '{path: $path, contents: .}' >> "$additions"
+          done
           jq -n \
             --arg repo "$GITHUB_REPOSITORY" \
             --arg branch "$GITHUB_REF_NAME" \
             --arg head "$(git rev-parse HEAD)" \
-            --argjson additions "$additions" \
+            --slurpfile additions "$additions" \
             '{query: "mutation($input: CreateCommitOnBranchInput!) { createCommitOnBranch(input: $input) { commit { url } } }",
               variables: {input: {
                 branch: {repositoryNameWithOwner: $repo, branchName: $branch},
