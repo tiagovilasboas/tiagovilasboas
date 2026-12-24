@@ -1,0 +1,1 @@
+node --test scripts/console/console.test.mjs
